@@ -1,0 +1,183 @@
+html {
+    font-family: 'Urbanist', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: clamp(1rem, 0.5rem + 1.3vw, 1.625rem);
+    background-color: #E9EAF8;
+
+}
+
+/* ================== HEADER ================== */
+
+header {
+    margin: 2vw 10vw 2vw 10vw;
+}
+
+header nav {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+header nav img {
+    width: 6vw;    
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li{
+    margin: 0vw 0vw 0vw 1vw; /* Alinhamento interno */
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+a.bt{
+    background-color: #747ED1;
+    color: #ffff;
+    padding: 10px 20px 10px 20px;
+    border-radius: 400px;
+}
+
+/* ================== BODY ================== */
+
+
+/* ================== BANNER ================== */
+
+section.banner {
+    color: #fff;
+    text-align  : center;
+    background-color: #51225E;
+    margin: 0vw 10vw 0vw 10vw;
+    border-radius: 15px;
+    padding: 10vw 28vw 10vw 28vw;
+}
+
+section.banner h1{
+    font-weight: 720;
+    font-size: 1.4rem;
+    margin: 0vw 0vw 1.2vw 0vw;
+}
+
+section.banner p{
+    font-size: 0.7rem;
+    font-weight: 400;
+}
+
+/* ================== BODY ================== */
+
+
+/* ================== WEBDESIGN ================== */
+section.webdesign {
+    
+    background-color: #fefefe;
+    margin: 2vw 10vw 2vw 10vw;
+    padding: 5vw 10vw 5vw 10vw;
+    border-radius: 15px;
+}
+
+section.webdesign h2{
+    font-weight: 500;
+    font-size: 1.2rem;
+    padding: 0vw 16vw 4vw 16vw;
+    text-align: center;
+}
+
+section.webdesign img{
+    width: 90vw;
+}
+
+section.webdesign div.principal{
+    display: flex;
+}
+
+section.webdesign div.texto{
+    padding: 0.5vw 4vw 2vw 4vw;
+}
+
+section h3{
+    font-size: 1rem;
+}
+
+section.webdesign p{
+    font-size: 0.7rem;
+    margin: 1.5vw 0vw 2vw 0vw;
+    color: #60697B;
+}
+
+section.webdesign h3{
+    font-weight: 500;
+}
+
+section.webdesign a.bt2{
+    background-color: #E9EAF8;
+    font-size: 0.9vw;
+    font-weight: 500;
+    color: #747ED1;
+    padding: 14px 25px 14px 25px;
+    border-radius: 400px;
+}
+
+section.webdesign span.offer{
+    color: #8D9DB9;
+}
+
+
+/* ================== VIDEO ================== */
+
+section.video {
+    background-color: #fefefe;
+    margin: 2vw 10vw 2vw 10vw;
+    padding: 5vw 10vw 5vw 10vw;
+    border-radius: 15px;
+    text-align: center;
+}
+
+section.video iframe{
+    width: 50vw;
+    height: 25vw;
+}
+
+section.video h2{
+    padding: 2vw 15vw 1.5vw 15vw;
+    font-weight: 500;
+    font-size: 1.5vw;
+}
+
+section.video div.principal2{
+    display: flex;
+    padding: 0vw 12vw 0vw 12vw;
+}
+
+section.video p{
+    font-size: 0.7rem;
+    color: #60697B;
+    padding: 0.5vw 1vw 0.5vw 1vw;
+}
+
+section.video h3{
+    font-size: 0.9rem;
+    padding: 0.5vw ;
+}
+
+/* ================== Footer ================== */
+
+footer {
+    background-color: #21262C;
+    margin: 2vw 10vw 2vw 10vw;
+    padding: 2vw 10vw 2vw 10vw;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 0.7rem;
+    color: #fff;
+}
+
+footer p{
+    padding: 0vw 0vw 0.4vw 0vw;
+}
+
+footer ul{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
